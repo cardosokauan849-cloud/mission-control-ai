@@ -1,0 +1,23 @@
+[
+    {
+        "nome": "Normal",
+        "temperatura": 35,
+        "energia": 85,
+        "buffer": 20,
+        "geolocalizacao": 98
+    },
+    {
+        "nome": "Incêndio",
+        "temperatura": 85,
+        "energia": 50,
+        "buffer": 40,
+        "geolocalizacao": 96
+    },
+    {
+        "nome": "Crítico",
+        "temperatura": 90,
+        "energia": 15,
+        "buffer": 95,
+        "geolocalizacao": 88
+    }
+]
